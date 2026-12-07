@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<script>
+  // Apparence choisie par le visiteur (Auto par défaut = réglage de l'appareil), appliquée avant l'affichage.
+  try { var t = localStorage.getItem('hexalyn-site-theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+</script>
+<meta name="theme-color" content="#F2F1EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0D10" media="(prefers-color-scheme: dark)">
+<meta property="og:site_name" content="Hexalyn">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<title>Services · Automatisation n8n, sites web, conseil IT et cybersécurité · Hexalyn</title>
+<meta name="description" content="Automatisation des tâches avec n8n, création de sites web pour artisans et TPE, conseil informatique et cybersécurité : ce que comprend chaque service Hexalyn.">
+<meta property="og:title" content="Les services Hexalyn">
+<meta property="og:description" content="Automatisation n8n, sites web, conseil informatique et cybersécurité pour artisans, TPE et PME.">
+  <script type="module" crossorigin src="/assets/icons-C3g5-17W.js"></script>
+  <script type="module" crossorigin src="/assets/main-BQdXAM2P.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/main-DOiSQ-wp.css">
+</head>
+<body data-page="services">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+  <div class="wrap hdr">
+    <a class="brand" href="/" aria-label="Hexalyn, accueil"><svg viewBox="0 -2 264.5 62" style="height:24px;width:auto" role="img" aria-label="Hexalyn"><path d="M32 13 50.5 23.5v21L32 55 13.5 44.5v-21Z" stroke="currentColor" stroke-width="4.5" fill="none"/><path d="M13.5 34h37" stroke="currentColor" stroke-width="4.5"/><path d="M32 13V5" stroke="currentColor" stroke-width="3"/><circle cx="32" cy="4.5" r="3.4" fill="var(--ground)" stroke="var(--logo-orange)" stroke-width="2.6"/><rect x="26.5" y="28.5" width="11" height="11" fill="var(--logo-orange)"/><g transform="translate(80 3)"><g fill="none" stroke="currentColor" stroke-width="6.5" stroke-linejoin="miter"><path transform="translate(3.25 0)" d="M0 4V40M0 22L6 16H14L20 22V40"/><path transform="translate(30.25 0)" d="M20 40H6L0 34V22L6 16H14L20 22V28H0"/><path transform="translate(57.25 0)" d="M0 16L20 40M20 16L0 40"/><path transform="translate(84.25 0)" d="M2 16H14L20 22V40M20 28H6L0 34L6 40H20"/><path transform="translate(111.25 0)" d="M0 4V34L6 40H8"/><path transform="translate(126.25 0)" d="M0 16V28L6 34H20M20 16V44L14 50H2"/><path transform="translate(153.25 0)" d="M0 16V40M0 22L6 16H14L20 22V40"/></g></g></svg></a>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <ul class="nav-links">
+        <li><a href="/" data-nav="home">Accueil</a></li>
+        <li><a href="/services/" data-nav="services">Services</a></li>
+        <li><a href="/#cas-concrets" data-nav="cas">Cas concrets</a></li>
+        <li><a href="/hexalyn-pro/" data-nav="pro">Hexalyn Pro <span class="badge">Bêta</span></a></li>
+        <li><a href="/tarifs/" data-nav="tarifs">Tarifs</a></li>
+        <li><a href="/contact/" data-nav="contact">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a class="btn sm" href="/pro/">Accéder à Hexalyn Pro</a>
+        <a class="btn primary sm" href="/contact/">Demander un devis</a>
+      </div>
+    </nav>
+    <div class="theme-wrap">
+      <button class="theme-btn" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="Apparence : automatique">
+        <span data-theme-icon="auto"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" style="fill:currentColor"/></svg></span><span data-theme-icon="light"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg></span><span data-theme-icon="dark"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg></span>
+      </button>
+      <div class="theme-menu" id="theme-menu" role="menu" aria-label="Apparence" hidden>
+        <button type="button" role="menuitemradio" data-theme-set="auto" aria-checked="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" style="fill:currentColor"/></svg>Automatique<small>Suit votre appareil</small></button>
+        <button type="button" role="menuitemradio" data-theme-set="light" aria-checked="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg>Clair</button>
+        <button type="button" role="menuitemradio" data-theme-set="dark" aria-checked="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg>Sombre</button>
+      </div>
+    </div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="l1" d="M4 7h16"/><path class="l2" d="M4 12h16"/><path class="l3" d="M4 17h16"/></svg>
+      <span class="sr">Menu</span>
+    </button>
+  </div>
+</header>
+
+<main id="contenu">
+  <header class="page-head circuit">
+    <div class="wrap">
+      <p class="eyebrow"><b>●</b> Services</p>
+      <h1>Des outils qui travaillent pour vous, pas l'inverse</h1>
+      <p class="lead">Chaque mission commence par un audit gratuit : on part de vos journées, de vos outils et de vos priorités, pas d'une solution toute faite.</p>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <section class="svc" id="automatisation" aria-labelledby="t-auto">
+      <div>
+        <span class="card-ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="6" height="6"/><rect x="15" y="15" width="6" height="6"/><path d="M9 6h5l3 3v6M6 9v5l3 3h6"/></svg></span>
+        <p class="eyebrow"><b>01</b> Automatisation métier</p>
+        <h2 id="t-auto">Les tâches répétitives tournent toutes seules</h2>
+        <p>Recopier une demande dans un tableau, relancer un devis, envoyer la même facture au comptable : ce sont des minutes qui s'additionnent. Je relie vos outils entre eux avec <b>n8n</b>, un outil d'automatisation fiable et ouvert, hébergé en Europe ou chez vous.</p>
+        <div class="svc-for"><span>Artisans</span><span>TPE et PME</span><span>Indépendants</span><span>Associations</span></div>
+      </div>
+      <div>
+        <div class="svc-box">
+          <h3>Ce qu'on peut automatiser</h3>
+          <ul class="ticks">
+            <li>Demandes reçues par formulaire, mail ou SMS, centralisées et suivies</li>
+            <li>Devis préremplis, relances automatiques par mail ou SMS</li>
+            <li>Factures transmises au comptable, alertes d'impayés</li>
+            <li>Synchronisation entre agenda, CRM, tableur et logiciel de facturation</li>
+            <li>Tableaux de bord mis à jour sans saisie</li>
+          </ul>
+        </div>
+        <div class="svc-box">
+          <h3>Ce que vous recevez</h3>
+          <ul class="ticks">
+            <li>Des flux testés sur vos vrais cas, documentés simplement</li>
+            <li>Une prise en main avec vous, et un suivi en cas de besoin</li>
+            <li>Des outils dont vous restez propriétaire</li>
+          </ul>
+        </div>
+        <div class="svc-box svc-price"><span class="muted">Un flux à partir de</span><b>190 €</b><a class="link" href="/tarifs/#automatisation">Voir les tarifs →</a></div>
+      </div>
+    </section>
+
+    <section class="svc" id="sites-web" aria-labelledby="t-web">
+      <div>
+        <span class="card-ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9M12 3c-2.5 2.7-3.8 5.7-3.8 9s1.3 6.3 3.8 9"/></svg></span>
+        <p class="eyebrow"><b>02</b> Création de sites web</p>
+        <h2 id="t-web">Un site qui amène des demandes de devis</h2>
+        <p>Votre site est souvent le premier contact avec un client. Je crée des sites vitrines et professionnels rapides, lisibles sur téléphone et pensés pour être trouvés sur Google dans votre secteur.</p>
+        <div class="svc-for"><span>Artisans</span><span>Commerces</span><span>TPE et PME</span><span>Professions libérales</span></div>
+      </div>
+      <div>
+        <div class="svc-box">
+          <h3>Inclus</h3>
+          <ul class="ticks">
+            <li>Design sur mesure à vos couleurs, adapté au mobile</li>
+            <li>Référencement local : pages services, ville, fiche Google</li>
+            <li>Formulaire de contact ou de devis, prise de rendez-vous en ligne</li>
+            <li>Mentions légales, conformité RGPD et chargement rapide</li>
+            <li>Mise en ligne, nom de domaine et formation pour modifier vos textes</li>
+          </ul>
+        </div>
+        <div class="svc-box">
+          <h3>En option</h3>
+          <ul class="ticks">
+            <li>Maintenance, sauvegardes et mises à jour mensuelles</li>
+            <li>Connexion du formulaire à vos automatisations</li>
+          </ul>
+        </div>
+        <div class="svc-box svc-price"><span class="muted">Site vitrine à partir de</span><b>490 €</b><a class="link" href="/tarifs/#sites-web">Voir les tarifs →</a></div>
+      </div>
+    </section>
+
+    <section class="svc" id="conseil-it" aria-labelledby="t-it">
+      <div>
+        <span class="card-ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="6" y="6" width="12" height="12"/><rect x="10" y="10" width="4" height="4"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></span>
+        <p class="eyebrow"><b>03</b> Conseil informatique</p>
+        <h2 id="t-it">Les bons outils, bien installés</h2>
+        <p>Des postes lents, des logiciels qui ne se parlent pas, des abonnements en double : je fais le point sur votre installation et je vous aide à choisir et mettre en place ce qui vous fera vraiment gagner du temps.</p>
+        <div class="svc-for"><span>TPE et PME</span><span>Cabinets</span><span>Artisans</span></div>
+      </div>
+      <div>
+        <div class="svc-box">
+          <h3>Ce que comprend l'accompagnement</h3>
+          <ul class="ticks">
+            <li>Audit de l'infrastructure : postes, réseau, logiciels, abonnements</li>
+            <li>Choix d'outils adaptés à votre taille et à votre budget</li>
+            <li>Optimisation et remise en état des postes de travail</li>
+            <li>Plan de digitalisation par étapes, avec priorités chiffrées</li>
+            <li>Formation de l'équipe aux nouveaux outils</li>
+          </ul>
+        </div>
+        <div class="svc-box svc-price"><span class="muted">Audit à partir de</span><b>190 €</b><a class="link" href="/tarifs/#conseil">Voir les tarifs →</a></div>
+      </div>
+    </section>
+
+    <section class="svc" id="cybersecurite" aria-labelledby="t-cyber">
+      <div>
+        <span class="card-ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
+        <p class="eyebrow"><b>04</b> Cybersécurité</p>
+        <h2 id="t-cyber">Protéger vos données sans compliquer votre journée</h2>
+        <p>Les petites entreprises sont la cible de la majorité des attaques, souvent par un simple mail piégé. Quelques protections bien choisies suffisent à éviter l'essentiel : je les mets en place et je forme votre équipe.</p>
+        <div class="svc-for"><span>TPE et PME</span><span>Cabinets</span><span>Associations</span></div>
+      </div>
+      <div>
+        <div class="svc-box">
+          <h3>Ce que je mets en place</h3>
+          <ul class="ticks">
+            <li>Sauvegardes automatiques, dont une copie hors site, testées régulièrement</li>
+            <li>Sécurisation des accès : gestionnaire de mots de passe, double authentification</li>
+            <li>Protection de la messagerie contre l'usurpation et le hameçonnage</li>
+            <li>Mises à jour, antivirus et droits d'accès vérifiés</li>
+            <li>Sensibilisation de l'équipe et procédure en cas d'incident</li>
+          </ul>
+        </div>
+        <div class="svc-box svc-price"><span class="muted">Audit sécurité à partir de</span><b>190 €</b><a class="link" href="/tarifs/#conseil">Voir les tarifs →</a></div>
+      </div>
+    </section>
+  </div>
+
+  <section class="section alt">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow"><b>●</b> Méthode</p>
+        <h2>Simple, du premier appel au suivi</h2>
+      </div>
+      <ol class="steps">
+        <li><h3>Audit gratuit</h3><p>30 minutes, par téléphone ou en visio, pour comprendre votre activité et vos priorités.</p></li>
+        <li><h3>Proposition claire</h3><p>Un devis détaillé : ce qui est fait, le prix, le délai et le gain attendu.</p></li>
+        <li><h3>Mise en place et suivi</h3><p>Installation, tests, formation, puis un suivi pour ajuster après quelques semaines d'usage.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="cta-band circuit">
+        <div>
+          <h2>Un besoin précis, ou juste une question ?</h2>
+          <p>Décrivez votre situation : je vous réponds sous 24 h ouvrées.</p>
+        </div>
+        <div class="actions"><a class="btn primary" href="/contact/">Demander un audit gratuit</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="/" aria-label="Hexalyn, accueil"><svg viewBox="0 -2 264.5 62" style="height:22px;width:auto" role="img" aria-label="Hexalyn"><path d="M32 13 50.5 23.5v21L32 55 13.5 44.5v-21Z" stroke="currentColor" stroke-width="4.5" fill="none"/><path d="M13.5 34h37" stroke="currentColor" stroke-width="4.5"/><path d="M32 13V5" stroke="currentColor" stroke-width="3"/><circle cx="32" cy="4.5" r="3.4" fill="var(--ground)" stroke="var(--logo-orange)" stroke-width="2.6"/><rect x="26.5" y="28.5" width="11" height="11" fill="var(--logo-orange)"/><g transform="translate(80 3)"><g fill="none" stroke="currentColor" stroke-width="6.5" stroke-linejoin="miter"><path transform="translate(3.25 0)" d="M0 4V40M0 22L6 16H14L20 22V40"/><path transform="translate(30.25 0)" d="M20 40H6L0 34V22L6 16H14L20 22V28H0"/><path transform="translate(57.25 0)" d="M0 16L20 40M20 16L0 40"/><path transform="translate(84.25 0)" d="M2 16H14L20 22V40M20 28H6L0 34L6 40H20"/><path transform="translate(111.25 0)" d="M0 4V34L6 40H8"/><path transform="translate(126.25 0)" d="M0 16V28L6 34H20M20 16V44L14 50H2"/><path transform="translate(153.25 0)" d="M0 16V40M0 22L6 16H14L20 22V40"/></g></g></svg></a>
+        <p>Automatisation, sites web, conseil informatique et cybersécurité pour les artisans, TPE et PME.</p>
+        <p class="mono muted">● Réponse sous 24 h ouvrées</p>
+      </div>
+      <div>
+        <h2 class="foot-title">Services</h2>
+        <ul>
+          <li><a href="/services/#automatisation">Automatisation (n8n)</a></li>
+          <li><a href="/services/#sites-web">Création de sites web</a></li>
+          <li><a href="/services/#conseil-it">Conseil informatique</a></li>
+          <li><a href="/services/#cybersecurite">Cybersécurité</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="foot-title">Navigation</h2>
+        <ul>
+          <li><a href="/">Accueil</a></li>
+          <li><a href="/#cas-concrets">Cas concrets</a></li>
+          <li><a href="/tarifs/">Tarifs</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/hexalyn-pro/">Hexalyn Pro <span class="badge">Bêta</span></a></li>
+          <li><a href="/pro/">Espace testeurs Hexalyn Pro</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="foot-title">Contact</h2>
+        <ul class="foot-contact">
+          <li><a href="mailto:abdelkader.boutchiche.pro@gmail.com">abdelkader.boutchiche.pro@gmail.com</a></li>
+          <li><a href="tel:+33629277254">06 29 27 72 54</a></li>
+          <li>Hem (59), métropole lilloise</li>
+          <li class="mono muted">SIREN 133 187 278</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span data-year>2026</span> Hexalyn</span>
+      <a href="/mentions-legales/">Mentions légales</a>
+      <a href="/legal.html">Conditions de la bêta Hexalyn Pro</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

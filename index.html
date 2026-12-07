@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<script>
+  // Anciens liens d'Hexalyn Pro (devis, factures, formulaires, connexion) servis à la racine :
+  // on les renvoie vers l'application, désormais sur /pro/, avant tout chargement.
+  (function () {
+    var s = location.search, h = location.hash;
+    if (/[?&](d|i|f|code|token_hash|error)=/.test(s) || /access_token=|error_description=|type=(magiclink|invite|recovery|signup)/.test(h)) location.replace('/pro/' + s + h);
+  })();
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<script>
+  // Apparence choisie par le visiteur (Auto par défaut = réglage de l'appareil), appliquée avant l'affichage.
+  try { var t = localStorage.getItem('hexalyn-site-theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+</script>
+<meta name="theme-color" content="#F2F1EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0D10" media="(prefers-color-scheme: dark)">
+<meta property="og:site_name" content="Hexalyn">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<title>Hexalyn · Automatisation, sites web et cybersécurité pour artisans, TPE et PME</title>
+<meta name="description" content="Hexalyn automatise les tâches répétitives des artisans, TPE et PME (n8n), crée des sites web qui amènent des clients, conseille sur l'informatique et sécurise vos données. Audit gratuit.">
+<meta property="og:title" content="Hexalyn · Moins d'administratif, plus de métier">
+<meta property="og:description" content="Automatisation n8n, sites web, conseil informatique et cybersécurité pour artisans, TPE et PME. Découvrez aussi Hexalyn Pro, en bêta gratuite.">
+  <script type="module" crossorigin src="/assets/icons-C3g5-17W.js"></script>
+  <script type="module" crossorigin src="/assets/main-BQdXAM2P.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/main-DOiSQ-wp.css">
+</head>
+<body data-page="home">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+  <div class="wrap hdr">
+    <a class="brand" href="/" aria-label="Hexalyn, accueil"><svg viewBox="0 -2 264.5 62" style="height:24px;width:auto" role="img" aria-label="Hexalyn"><path d="M32 13 50.5 23.5v21L32 55 13.5 44.5v-21Z" stroke="currentColor" stroke-width="4.5" fill="none"/><path d="M13.5 34h37" stroke="currentColor" stroke-width="4.5"/><path d="M32 13V5" stroke="currentColor" stroke-width="3"/><circle cx="32" cy="4.5" r="3.4" fill="var(--ground)" stroke="var(--logo-orange)" stroke-width="2.6"/><rect x="26.5" y="28.5" width="11" height="11" fill="var(--logo-orange)"/><g transform="translate(80 3)"><g fill="none" stroke="currentColor" stroke-width="6.5" stroke-linejoin="miter"><path transform="translate(3.25 0)" d="M0 4V40M0 22L6 16H14L20 22V40"/><path transform="translate(30.25 0)" d="M20 40H6L0 34V22L6 16H14L20 22V28H0"/><path transform="translate(57.25 0)" d="M0 16L20 40M20 16L0 40"/><path transform="translate(84.25 0)" d="M2 16H14L20 22V40M20 28H6L0 34L6 40H20"/><path transform="translate(111.25 0)" d="M0 4V34L6 40H8"/><path transform="translate(126.25 0)" d="M0 16V28L6 34H20M20 16V44L14 50H2"/><path transform="translate(153.25 0)" d="M0 16V40M0 22L6 16H14L20 22V40"/></g></g></svg></a>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <ul class="nav-links">
+        <li><a href="/" data-nav="home">Accueil</a></li>
+        <li><a href="/services/" data-nav="services">Services</a></li>
+        <li><a href="/#cas-concrets" data-nav="cas">Cas concrets</a></li>
+        <li><a href="/hexalyn-pro/" data-nav="pro">Hexalyn Pro <span class="badge">Bêta</span></a></li>
+        <li><a href="/tarifs/" data-nav="tarifs">Tarifs</a></li>
+        <li><a href="/contact/" data-nav="contact">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a class="btn sm" href="/pro/">Accéder à Hexalyn Pro</a>
+        <a class="btn primary sm" href="/contact/">Demander un devis</a>
+      </div>
+    </nav>
+    <div class="theme-wrap">
+      <button class="theme-btn" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="Apparence : automatique">
+        <span data-theme-icon="auto"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" style="fill:currentColor"/></svg></span><span data-theme-icon="light"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg></span><span data-theme-icon="dark"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg></span>
+      </button>
+      <div class="theme-menu" id="theme-menu" role="menu" aria-label="Apparence" hidden>
+        <button type="button" role="menuitemradio" data-theme-set="auto" aria-checked="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" style="fill:currentColor"/></svg>Automatique<small>Suit votre appareil</small></button>
+        <button type="button" role="menuitemradio" data-theme-set="light" aria-checked="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg>Clair</button>
+        <button type="button" role="menuitemradio" data-theme-set="dark" aria-checked="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg>Sombre</button>
+      </div>
+    </div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="l1" d="M4 7h16"/><path class="l2" d="M4 12h16"/><path class="l3" d="M4 17h16"/></svg>
+      <span class="sr">Menu</span>
+    </button>
+  </div>
+</header>
+
+<main id="contenu">
+
+  <section class="hero circuit">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow"><b>●</b> Artisans, TPE et PME</p>
+        <h1>Moins d'administratif, <span class="accent">plus de métier.</span></h1>
+        <p class="lead">J'automatise les tâches répétitives, je crée des sites qui amènent des clients et je sécurise votre informatique. Avec les outils que vous utilisez déjà, sans jargon.</p>
+        <div class="actions">
+          <a class="btn primary" href="/contact/">Demander un audit gratuit</a>
+          <a class="btn" href="/services/">Découvrir les services</a>
+        </div>
+        <ul class="hero-proof">
+          <li>Audit offert de 30 minutes</li>
+          <li>Devis clair, sans engagement</li>
+          <li>Accompagnement après la mise en place</li>
+        </ul>
+      </div>
+
+      <div class="flow-card" role="img" aria-label="Exemple d'automatisation : une demande reçue par le formulaire du site devient un devis, puis une relance automatique, puis une ligne dans le tableau de bord.">
+        <div class="flow-top"><b>Demande de devis</b><span class="status">actif</span></div>
+        <div class="flow-steps">
+          <div class="flow-step on"><span class="flow-ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span><div><b>Formulaire du site</b><span>M. Durand, fuite sous évier</span></div><time>08:02</time></div>
+          <div class="flow-step on pulse"><span class="flow-ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 12h7M9 16h5"/></svg></span><div><b>Devis préparé</b><span>Envoyé avec lien de signature</span></div><time>08:04</time></div>
+          <div class="flow-step"><span class="flow-ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 11a8 8 0 0 0-14.5-4.5L4 8M4 4v4h4M4 13a8 8 0 0 0 14.5 4.5L20 16M20 20v-4h-4"/></svg></span><div><b>Relance automatique</b><span>Si pas de réponse sous 3 jours</span></div><time>J+3</time></div>
+          <div class="flow-step"><span class="flow-ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20V4M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg></span><div><b>Tableau de bord</b><span>Suivi du devis jusqu'au paiement</span></div><time>en continu</time></div>
+        </div>
+        <div class="flow-foot"><span class="muted">Temps passé par l'artisan</span><b>2 min</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="t-services">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow"><b>01</b> Services</p>
+        <h2 id="t-services">Quatre façons de vous faire gagner du temps</h2>
+        <p>Un seul interlocuteur pour votre organisation numérique : on commence par ce qui vous coûte le plus de temps.</p>
+      </div>
+      <div class="grid g4">
+        <a class="card" href="/services/#automatisation">
+          <span class="card-ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="6" height="6"/><rect x="15" y="15" width="6" height="6"/><path d="M9 6h5l3 3v6M6 9v5l3 3h6"/></svg></span>
+          <h3>Automatisation métier</h3>
+          <p>Devis, relances, factures, saisies en double : on connecte vos outils avec n8n pour que ces tâches tournent seules.</p>
+          <span class="link">En savoir plus →</span>
+        </a>
+        <a class="card" href="/services/#sites-web">
+          <span class="card-ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9M12 3c-2.5 2.7-3.8 5.7-3.8 9s1.3 6.3 3.8 9"/></svg></span>
+          <h3>Création de sites web</h3>
+          <p>Un site rapide, bien référencé sur Google, pensé pour transformer les visiteurs en demandes de devis.</p>
+          <span class="link">En savoir plus →</span>
+        </a>
+        <a class="card" href="/services/#conseil-it">
+          <span class="card-ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="6" y="6" width="12" height="12"/><rect x="10" y="10" width="4" height="4"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></span>
+          <h3>Conseil informatique</h3>
+          <p>Audit de votre installation, choix des bons outils, postes plus rapides et accompagnement à la digitalisation.</p>
+          <span class="link">En savoir plus →</span>
+        </a>
+        <a class="card" href="/services/#cybersecurite">
+          <span class="card-ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <h3>Cybersécurité</h3>
+          <p>Sauvegardes automatiques, comptes et messageries protégés, équipe sensibilisée aux arnaques par mail.</p>
+          <span class="link">En savoir plus →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="cas-concrets" aria-labelledby="t-cas">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow"><b>02</b> Cas concrets</p>
+        <h2 id="t-cas">Ce que ça change, au quotidien</h2>
+        <p>Quatre situations que je rencontre souvent. Choisissez celle qui vous ressemble.</p>
+      </div>
+
+      <div class="cases" data-cases>
+        <div class="cases-tabs" role="tablist" aria-label="Situations">
+          <button role="tab" id="tab-artisan" aria-controls="case-artisan" aria-selected="true">Artisan du bâtiment</button>
+          <button role="tab" id="tab-tpe" aria-controls="case-tpe" aria-selected="false" tabindex="-1">TPE / PME</button>
+          <button role="tab" id="tab-web" aria-controls="case-web" aria-selected="false" tabindex="-1">Visibilité en ligne</button>
+          <button role="tab" id="tab-secu" aria-controls="case-secu" aria-selected="false" tabindex="-1">Sécurité et informatique</button>
+        </div>
+
+        <div class="case" role="tabpanel" id="case-artisan" aria-labelledby="tab-artisan">
+          <div class="case-col before">
+            <h3><span class="badge">Avant</span> Le soir, après le chantier</h3>
+            <p class="case-who">Un plombier seul, des demandes par téléphone, mail et formulaire.</p>
+            <ol>
+              <li>Les demandes arrivent partout, certaines sont oubliées.</li>
+              <li>Les devis sont tapés le soir, envoyés deux ou trois jours après.</li>
+              <li>Personne ne relance : les devis restent sans réponse.</li>
+              <li>Le suivi se fait de mémoire ou sur un carnet.</li>
+            </ol>
+          </div>
+          <div class="case-col after">
+            <h3><span class="badge ok">Après</span> Tout s'enchaîne</h3>
+            <p class="case-who">Un flux n8n relie le formulaire du site, les devis, les mails et SMS, et un tableau de bord.</p>
+            <ol>
+              <li>Chaque demande reçoit une réponse automatique en quelques minutes.</li>
+              <li>Le devis est prérempli à partir de la demande, il ne reste qu'à vérifier.</li>
+              <li>Relance par mail puis SMS si le client ne répond pas.</li>
+              <li>Un tableau de bord montre où en est chaque demande.</li>
+            </ol>
+          </div>
+          <div class="case-gain">
+            <div><b>3 à 5 h</b><span>d'administratif en moins par semaine</span></div>
+            <div><b>&lt; 5 min</b><span>pour répondre à une nouvelle demande</span></div>
+            <div><b>0</b><span>devis oublié sans relance</span></div>
+          </div>
+        </div>
+
+        <div class="case" role="tabpanel" id="case-tpe" aria-labelledby="tab-tpe" hidden>
+          <div class="case-col before">
+            <h3><span class="badge">Avant</span> La fin de mois qui déborde</h3>
+            <p class="case-who">Une entreprise de 8 personnes, factures et justificatifs éparpillés.</p>
+            <ol>
+              <li>Les factures fournisseurs arrivent par mail et se perdent.</li>
+              <li>Les justificatifs sont rassemblés à la main pour le comptable.</li>
+              <li>Les impayés sont repérés tard, souvent trop tard.</li>
+            </ol>
+          </div>
+          <div class="case-col after">
+            <h3><span class="badge ok">Après</span> La compta se prépare toute seule</h3>
+            <p class="case-who">Factures synchronisées entre la messagerie, le logiciel de facturation et le dossier partagé du comptable.</p>
+            <ol>
+              <li>Chaque pièce reçue par mail est classée et renommée automatiquement.</li>
+              <li>Le comptable retrouve tout dans un dossier partagé, chaque mois.</li>
+              <li>Une alerte signale chaque facture client en retard, avec relance préparée.</li>
+            </ol>
+          </div>
+          <div class="case-gain">
+            <div><b>1 jour</b><span>gagné à chaque clôture mensuelle</span></div>
+            <div><b>J+1</b><span>alerte dès qu'une facture est en retard</span></div>
+            <div><b>100 %</b><span>des pièces retrouvées au même endroit</span></div>
+          </div>
+        </div>
+
+        <div class="case" role="tabpanel" id="case-web" aria-labelledby="tab-web" hidden>
+          <div class="case-col before">
+            <h3><span class="badge">Avant</span> Invisible sur Google</h3>
+            <p class="case-who">Un électricien recommandé par le bouche-à-oreille, sans site ou avec un site daté.</p>
+            <ol>
+              <li>Les clients qui cherchent « électricien + ville » trouvent les concurrents.</li>
+              <li>Les rendez-vous se calent par téléphone, souvent en plein chantier.</li>
+              <li>Aucune idée du nombre de demandes perdues.</li>
+            </ol>
+          </div>
+          <div class="case-col after">
+            <h3><span class="badge ok">Après</span> Un site qui travaille pour vous</h3>
+            <p class="case-who">Un site professionnel rapide, référencé localement, avec prise de rendez-vous en ligne.</p>
+            <ol>
+              <li>Pages pensées pour les recherches locales et la fiche Google.</li>
+              <li>Le client choisit un créneau libre, synchronisé avec votre agenda.</li>
+              <li>Chaque demande arrive au même endroit, avec ses coordonnées.</li>
+            </ol>
+          </div>
+          <div class="case-gain">
+            <div><b>&lt; 2 s</b><span>de chargement sur mobile</span></div>
+            <div><b>24 h/24</b><span>de prise de rendez-vous</span></div>
+            <div><b>0</b><span>appel en plein chantier pour caler un créneau</span></div>
+          </div>
+        </div>
+
+        <div class="case" role="tabpanel" id="case-secu" aria-labelledby="tab-secu" hidden>
+          <div class="case-col before">
+            <h3><span class="badge">Avant</span> Tout repose sur un seul ordinateur</h3>
+            <p class="case-who">Un cabinet de 5 personnes, mots de passe partagés, pas de sauvegarde testée.</p>
+            <ol>
+              <li>Un disque qui lâche ou un rançongiciel, et des années de fichiers disparaissent.</li>
+              <li>Le même mot de passe sert partout, parfois noté sur un post-it.</li>
+              <li>Un faux mail de livraison suffit à piéger quelqu'un.</li>
+            </ol>
+          </div>
+          <div class="case-col after">
+            <h3><span class="badge ok">Après</span> Des protections simples et vérifiées</h3>
+            <p class="case-who">Sauvegardes automatiques, comptes sécurisés et équipe sensibilisée.</p>
+            <ol>
+              <li>Sauvegarde quotidienne automatique, dont une copie hors site, testée chaque mois.</li>
+              <li>Gestionnaire de mots de passe et double authentification sur les comptes clés.</li>
+              <li>Une session de sensibilisation pour reconnaître le hameçonnage.</li>
+            </ol>
+          </div>
+          <div class="case-gain">
+            <div><b>3 copies</b><span>de vos données, dont une hors site</span></div>
+            <div><b>MFA</b><span>sur la messagerie et les comptes bancaires</span></div>
+            <div><b>1 h</b><span>pour former l'équipe aux bons réflexes</span></div>
+          </div>
+        </div>
+      </div>
+      <p class="case-note">Situations types et gains estimés à partir de cas courants : ils varient selon votre activité et vos outils. L'audit gratuit sert justement à les chiffrer pour vous.</p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="t-pro">
+    <div class="wrap">
+      <div class="spotlight graphite">
+        <div>
+          <p class="eyebrow"><b>03</b> Hexalyn Pro <span class="badge">Bêta fermée</span></p>
+          <h2 id="t-pro">L'application qui gère l'administratif des artisans</h2>
+          <p class="lead">De la demande du client jusqu'au paiement : Hexalyn Pro regroupe vos demandes, prépare vos devis, les fait signer en ligne, transforme le devis en facture et relance pour vous.</p>
+          <div class="notice" role="note">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 2 21h20z"/><path d="M12 10v5M12 18v.5"/></svg>
+            <div><b>Bêta fermée, en cours d'évolution</b><p>Hexalyn Pro est testé gratuitement par un petit groupe d'artisans. L'outil est susceptible de subir d'importantes modifications, fonctionnelles et visuelles, avant son lancement officiel.</p></div>
+          </div>
+          <div class="actions">
+            <a class="btn primary" href="/hexalyn-pro/#acces-beta">Rejoindre la bêta gratuite</a>
+            <a class="btn" href="/hexalyn-pro/">Découvrir Hexalyn Pro</a>
+          </div>
+          <p class="mono muted" style="margin-top:20px">Déjà testeur ? <a class="link" href="/pro/">Se connecter à l'application →</a></p>
+        </div>
+        <ul class="feat-list">
+          <li><span class="n">01</span><div><b>Toutes les demandes au même endroit</b><span>Mails analysés dans Gmail, formulaire en ligne, demandes manuelles.</span></div></li>
+          <li><span class="n">02</span><div><b>Devis à votre logo en quelques gestes</b><span>Envoyé par mail avec un lien de signature en ligne.</span></div></li>
+          <li><span class="n">03</span><div><b>Du devis signé à la facture</b><span>Facture créée en un geste, numérotée, au format PDF.</span></div></li>
+          <li><span class="n">04</span><div><b>Relances et encaissements suivis</b><span>Relances des devis et des impayés, paiements marqués, historique complet.</span></div></li>
+          <li><span class="n">05</span><div><b>Agenda et fiches clients</b><span>Rendez-vous dans Google Agenda, historique de chaque client.</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" aria-labelledby="t-methode">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow"><b>04</b> Méthode</p>
+        <h2 id="t-methode">Comment on travaille ensemble</h2>
+      </div>
+      <ol class="steps">
+        <li><h3>Audit gratuit</h3><p>30 minutes pour comprendre votre activité, vos outils et ce qui vous fait perdre du temps.</p></li>
+        <li><h3>Proposition claire</h3><p>Un devis détaillé avec le gain attendu, le prix et le délai. Vous décidez sans pression.</p></li>
+        <li><h3>Mise en place et suivi</h3><p>Je mets en place, je vous forme, puis je reste disponible pour ajuster ce qui doit l'être.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="cta-band circuit">
+        <div>
+          <h2>Par quoi commencer ?</h2>
+          <p>Décrivez votre situation en quelques lignes : je vous réponds sous 24 h ouvrées avec une première piste.</p>
+        </div>
+        <div class="actions">
+          <a class="btn primary" href="/contact/">Demander un audit gratuit</a>
+          <a class="btn" href="tel:+33629277254">06 29 27 72 54</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="/" aria-label="Hexalyn, accueil"><svg viewBox="0 -2 264.5 62" style="height:22px;width:auto" role="img" aria-label="Hexalyn"><path d="M32 13 50.5 23.5v21L32 55 13.5 44.5v-21Z" stroke="currentColor" stroke-width="4.5" fill="none"/><path d="M13.5 34h37" stroke="currentColor" stroke-width="4.5"/><path d="M32 13V5" stroke="currentColor" stroke-width="3"/><circle cx="32" cy="4.5" r="3.4" fill="var(--ground)" stroke="var(--logo-orange)" stroke-width="2.6"/><rect x="26.5" y="28.5" width="11" height="11" fill="var(--logo-orange)"/><g transform="translate(80 3)"><g fill="none" stroke="currentColor" stroke-width="6.5" stroke-linejoin="miter"><path transform="translate(3.25 0)" d="M0 4V40M0 22L6 16H14L20 22V40"/><path transform="translate(30.25 0)" d="M20 40H6L0 34V22L6 16H14L20 22V28H0"/><path transform="translate(57.25 0)" d="M0 16L20 40M20 16L0 40"/><path transform="translate(84.25 0)" d="M2 16H14L20 22V40M20 28H6L0 34L6 40H20"/><path transform="translate(111.25 0)" d="M0 4V34L6 40H8"/><path transform="translate(126.25 0)" d="M0 16V28L6 34H20M20 16V44L14 50H2"/><path transform="translate(153.25 0)" d="M0 16V40M0 22L6 16H14L20 22V40"/></g></g></svg></a>
+        <p>Automatisation, sites web, conseil informatique et cybersécurité pour les artisans, TPE et PME.</p>
+        <p class="mono muted">● Réponse sous 24 h ouvrées</p>
+      </div>
+      <div>
+        <h2 class="foot-title">Services</h2>
+        <ul>
+          <li><a href="/services/#automatisation">Automatisation (n8n)</a></li>
+          <li><a href="/services/#sites-web">Création de sites web</a></li>
+          <li><a href="/services/#conseil-it">Conseil informatique</a></li>
+          <li><a href="/services/#cybersecurite">Cybersécurité</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="foot-title">Navigation</h2>
+        <ul>
+          <li><a href="/">Accueil</a></li>
+          <li><a href="/#cas-concrets">Cas concrets</a></li>
+          <li><a href="/tarifs/">Tarifs</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/hexalyn-pro/">Hexalyn Pro <span class="badge">Bêta</span></a></li>
+          <li><a href="/pro/">Espace testeurs Hexalyn Pro</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="foot-title">Contact</h2>
+        <ul class="foot-contact">
+          <li><a href="mailto:abdelkader.boutchiche.pro@gmail.com">abdelkader.boutchiche.pro@gmail.com</a></li>
+          <li><a href="tel:+33629277254">06 29 27 72 54</a></li>
+          <li>Hem (59), métropole lilloise</li>
+          <li class="mono muted">SIREN 133 187 278</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span data-year>2026</span> Hexalyn</span>
+      <a href="/mentions-legales/">Mentions légales</a>
+      <a href="/legal.html">Conditions de la bêta Hexalyn Pro</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

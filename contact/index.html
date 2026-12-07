@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<script>
+  // Apparence choisie par le visiteur (Auto par défaut = réglage de l'appareil), appliquée avant l'affichage.
+  try { var t = localStorage.getItem('hexalyn-site-theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+</script>
+<meta name="theme-color" content="#F2F1EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0D10" media="(prefers-color-scheme: dark)">
+<meta property="og:site_name" content="Hexalyn">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<title>Contact · Demander un devis ou un audit gratuit · Hexalyn</title>
+<meta name="description" content="Contactez Hexalyn pour un audit gratuit, un devis de site web, d'automatisation n8n, de conseil informatique ou de cybersécurité. Réponse sous 24 h ouvrées.">
+<meta property="og:title" content="Contacter Hexalyn">
+<meta property="og:description" content="Audit gratuit et devis sans engagement. Réponse sous 24 h ouvrées.">
+  <script type="module" crossorigin src="/assets/icons-C3g5-17W.js"></script>
+  <script type="module" crossorigin src="/assets/main-BQdXAM2P.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/main-DOiSQ-wp.css">
+</head>
+<body data-page="contact">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+  <div class="wrap hdr">
+    <a class="brand" href="/" aria-label="Hexalyn, accueil"><svg viewBox="0 -2 264.5 62" style="height:24px;width:auto" role="img" aria-label="Hexalyn"><path d="M32 13 50.5 23.5v21L32 55 13.5 44.5v-21Z" stroke="currentColor" stroke-width="4.5" fill="none"/><path d="M13.5 34h37" stroke="currentColor" stroke-width="4.5"/><path d="M32 13V5" stroke="currentColor" stroke-width="3"/><circle cx="32" cy="4.5" r="3.4" fill="var(--ground)" stroke="var(--logo-orange)" stroke-width="2.6"/><rect x="26.5" y="28.5" width="11" height="11" fill="var(--logo-orange)"/><g transform="translate(80 3)"><g fill="none" stroke="currentColor" stroke-width="6.5" stroke-linejoin="miter"><path transform="translate(3.25 0)" d="M0 4V40M0 22L6 16H14L20 22V40"/><path transform="translate(30.25 0)" d="M20 40H6L0 34V22L6 16H14L20 22V28H0"/><path transform="translate(57.25 0)" d="M0 16L20 40M20 16L0 40"/><path transform="translate(84.25 0)" d="M2 16H14L20 22V40M20 28H6L0 34L6 40H20"/><path transform="translate(111.25 0)" d="M0 4V34L6 40H8"/><path transform="translate(126.25 0)" d="M0 16V28L6 34H20M20 16V44L14 50H2"/><path transform="translate(153.25 0)" d="M0 16V40M0 22L6 16H14L20 22V40"/></g></g></svg></a>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <ul class="nav-links">
+        <li><a href="/" data-nav="home">Accueil</a></li>
+        <li><a href="/services/" data-nav="services">Services</a></li>
+        <li><a href="/#cas-concrets" data-nav="cas">Cas concrets</a></li>
+        <li><a href="/hexalyn-pro/" data-nav="pro">Hexalyn Pro <span class="badge">Bêta</span></a></li>
+        <li><a href="/tarifs/" data-nav="tarifs">Tarifs</a></li>
+        <li><a href="/contact/" data-nav="contact">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a class="btn sm" href="/pro/">Accéder à Hexalyn Pro</a>
+        <a class="btn primary sm" href="/contact/">Demander un devis</a>
+      </div>
+    </nav>
+    <div class="theme-wrap">
+      <button class="theme-btn" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="Apparence : automatique">
+        <span data-theme-icon="auto"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" style="fill:currentColor"/></svg></span><span data-theme-icon="light"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg></span><span data-theme-icon="dark"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg></span>
+      </button>
+      <div class="theme-menu" id="theme-menu" role="menu" aria-label="Apparence" hidden>
+        <button type="button" role="menuitemradio" data-theme-set="auto" aria-checked="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" style="fill:currentColor"/></svg>Automatique<small>Suit votre appareil</small></button>
+        <button type="button" role="menuitemradio" data-theme-set="light" aria-checked="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg>Clair</button>
+        <button type="button" role="menuitemradio" data-theme-set="dark" aria-checked="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg>Sombre</button>
+      </div>
+    </div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="l1" d="M4 7h16"/><path class="l2" d="M4 12h16"/><path class="l3" d="M4 17h16"/></svg>
+      <span class="sr">Menu</span>
+    </button>
+  </div>
+</header>
+
+<main id="contenu">
+  <header class="page-head circuit">
+    <div class="wrap">
+      <p class="eyebrow"><b>●</b> Contact</p>
+      <h1>Parlons de votre projet</h1>
+      <p class="lead">Quelques lignes suffisent. Je vous réponds sous 24 h ouvrées, avec une première piste ou une proposition d'audit gratuit.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="wrap contact-grid">
+      <div class="form-card">
+        <h2>Votre message</h2>
+        <form class="form" data-lead="contact" novalidate>
+          <div class="row2">
+            <label class="field"><span>Nom et prénom</span><input name="nom" autocomplete="name" required><small class="err"></small></label>
+            <label class="field"><span>Entreprise <span class="opt">(facultatif)</span></span><input name="entreprise" autocomplete="organization"><small class="err"></small></label>
+          </div>
+          <div class="row2">
+            <label class="field"><span>Email</span><input type="email" name="email" autocomplete="email" required><small class="err"></small></label>
+            <label class="field"><span>Téléphone <span class="opt">(facultatif)</span></span><input type="tel" name="telephone" autocomplete="tel" inputmode="tel"><small class="err"></small></label>
+          </div>
+          <label class="field"><span>Sujet</span>
+            <select name="sujet" required>
+              <option value="">Choisir</option>
+              <option>Automatisation n8n</option>
+              <option>Création de site web</option>
+              <option>Conseil IT</option>
+              <option>Cybersécurité</option>
+              <option>Accès bêta Hexalyn Pro</option>
+              <option>Autre</option>
+            </select><small class="err"></small></label>
+          <label class="field"><span>Message</span><textarea name="message" required minlength="10" placeholder="Votre activité, ce qui vous fait perdre du temps, ce que vous aimeriez changer…"></textarea><small class="err"></small></label>
+          <label class="consent"><input type="checkbox" name="consentement" required><span>J'accepte que mes informations soient utilisées pour répondre à ma demande. <a href="/mentions-legales/#donnees">En savoir plus</a></span></label>
+          <small class="err" data-err="consentement"></small>
+          <button class="btn primary block" type="submit">Envoyer le message</button>
+          <div class="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+
+      <aside class="coords" aria-label="Coordonnées">
+        <a class="coord" href="mailto:abdelkader.boutchiche.pro@gmail.com"><span class="card-ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14"/><path d="m3 6 9 7 9-7"/></svg></span><div><span>Email</span><b>abdelkader.boutchiche.pro@gmail.com</b></div></a>
+        <a class="coord" href="tel:+33629277254"><span class="card-ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 3h4l2 5-3 2c1 2.5 3.5 5 6 6l2-3 5 2v4c0 1-1 2-2 2C10 21 3 14 3 5c0-1 1-2 2-2z"/></svg></span><div><span>Téléphone</span><b>06 29 27 72 54</b></div></a>
+        <div class="coord"><span class="card-ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><span>Délai de réponse</span><b>Sous 24 h ouvrées</b></div></div>
+        <div class="coord"><span class="card-ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span><div><span>Basé à Hem (59), métropole lilloise</span><b>Hexalyn · SIREN 133 187 278</b></div></div>
+        <div class="card">
+          <h3>Vous êtes artisan ?</h3>
+          <p>Hexalyn Pro, l'application qui gère vos devis, factures et relances, est en bêta fermée gratuite.</p>
+          <a class="link" href="/hexalyn-pro/#acces-beta">Demander un accès →</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="/" aria-label="Hexalyn, accueil"><svg viewBox="0 -2 264.5 62" style="height:22px;width:auto" role="img" aria-label="Hexalyn"><path d="M32 13 50.5 23.5v21L32 55 13.5 44.5v-21Z" stroke="currentColor" stroke-width="4.5" fill="none"/><path d="M13.5 34h37" stroke="currentColor" stroke-width="4.5"/><path d="M32 13V5" stroke="currentColor" stroke-width="3"/><circle cx="32" cy="4.5" r="3.4" fill="var(--ground)" stroke="var(--logo-orange)" stroke-width="2.6"/><rect x="26.5" y="28.5" width="11" height="11" fill="var(--logo-orange)"/><g transform="translate(80 3)"><g fill="none" stroke="currentColor" stroke-width="6.5" stroke-linejoin="miter"><path transform="translate(3.25 0)" d="M0 4V40M0 22L6 16H14L20 22V40"/><path transform="translate(30.25 0)" d="M20 40H6L0 34V22L6 16H14L20 22V28H0"/><path transform="translate(57.25 0)" d="M0 16L20 40M20 16L0 40"/><path transform="translate(84.25 0)" d="M2 16H14L20 22V40M20 28H6L0 34L6 40H20"/><path transform="translate(111.25 0)" d="M0 4V34L6 40H8"/><path transform="translate(126.25 0)" d="M0 16V28L6 34H20M20 16V44L14 50H2"/><path transform="translate(153.25 0)" d="M0 16V40M0 22L6 16H14L20 22V40"/></g></g></svg></a>
+        <p>Automatisation, sites web, conseil informatique et cybersécurité pour les artisans, TPE et PME.</p>
+        <p class="mono muted">● Réponse sous 24 h ouvrées</p>
+      </div>
+      <div>
+        <h2 class="foot-title">Services</h2>
+        <ul>
+          <li><a href="/services/#automatisation">Automatisation (n8n)</a></li>
+          <li><a href="/services/#sites-web">Création de sites web</a></li>
+          <li><a href="/services/#conseil-it">Conseil informatique</a></li>
+          <li><a href="/services/#cybersecurite">Cybersécurité</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="foot-title">Navigation</h2>
+        <ul>
+          <li><a href="/">Accueil</a></li>
+          <li><a href="/#cas-concrets">Cas concrets</a></li>
+          <li><a href="/tarifs/">Tarifs</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/hexalyn-pro/">Hexalyn Pro <span class="badge">Bêta</span></a></li>
+          <li><a href="/pro/">Espace testeurs Hexalyn Pro</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="foot-title">Contact</h2>
+        <ul class="foot-contact">
+          <li><a href="mailto:abdelkader.boutchiche.pro@gmail.com">abdelkader.boutchiche.pro@gmail.com</a></li>
+          <li><a href="tel:+33629277254">06 29 27 72 54</a></li>
+          <li>Hem (59), métropole lilloise</li>
+          <li class="mono muted">SIREN 133 187 278</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span data-year>2026</span> Hexalyn</span>
+      <a href="/mentions-legales/">Mentions légales</a>
+      <a href="/legal.html">Conditions de la bêta Hexalyn Pro</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

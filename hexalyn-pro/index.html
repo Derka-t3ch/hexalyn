@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<script>
+  // Apparence choisie par le visiteur (Auto par défaut = réglage de l'appareil), appliquée avant l'affichage.
+  try { var t = localStorage.getItem('hexalyn-site-theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+</script>
+<meta name="theme-color" content="#F2F1EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0D10" media="(prefers-color-scheme: dark)">
+<meta property="og:site_name" content="Hexalyn">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<title>Hexalyn Pro · L'application administrative des artisans (bêta fermée gratuite)</title>
+<meta name="description" content="Hexalyn Pro regroupe les demandes de vos clients, prépare vos devis, les fait signer en ligne, crée vos factures et relance pour vous. Bêta fermée gratuite : demandez votre accès.">
+<meta property="og:title" content="Hexalyn Pro · Bêta fermée gratuite pour les artisans">
+<meta property="og:description" content="De la demande du client au paiement, sans paperasse le soir. Demandez votre accès à la bêta gratuite.">
+  <script type="module" crossorigin src="/assets/icons-C3g5-17W.js"></script>
+  <script type="module" crossorigin src="/assets/main-BQdXAM2P.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/main-DOiSQ-wp.css">
+</head>
+<body data-page="pro">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+  <div class="wrap hdr">
+    <a class="brand" href="/" aria-label="Hexalyn, accueil"><svg viewBox="0 -2 264.5 62" style="height:24px;width:auto" role="img" aria-label="Hexalyn"><path d="M32 13 50.5 23.5v21L32 55 13.5 44.5v-21Z" stroke="currentColor" stroke-width="4.5" fill="none"/><path d="M13.5 34h37" stroke="currentColor" stroke-width="4.5"/><path d="M32 13V5" stroke="currentColor" stroke-width="3"/><circle cx="32" cy="4.5" r="3.4" fill="var(--ground)" stroke="var(--logo-orange)" stroke-width="2.6"/><rect x="26.5" y="28.5" width="11" height="11" fill="var(--logo-orange)"/><g transform="translate(80 3)"><g fill="none" stroke="currentColor" stroke-width="6.5" stroke-linejoin="miter"><path transform="translate(3.25 0)" d="M0 4V40M0 22L6 16H14L20 22V40"/><path transform="translate(30.25 0)" d="M20 40H6L0 34V22L6 16H14L20 22V28H0"/><path transform="translate(57.25 0)" d="M0 16L20 40M20 16L0 40"/><path transform="translate(84.25 0)" d="M2 16H14L20 22V40M20 28H6L0 34L6 40H20"/><path transform="translate(111.25 0)" d="M0 4V34L6 40H8"/><path transform="translate(126.25 0)" d="M0 16V28L6 34H20M20 16V44L14 50H2"/><path transform="translate(153.25 0)" d="M0 16V40M0 22L6 16H14L20 22V40"/></g></g></svg></a>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <ul class="nav-links">
+        <li><a href="/" data-nav="home">Accueil</a></li>
+        <li><a href="/services/" data-nav="services">Services</a></li>
+        <li><a href="/#cas-concrets" data-nav="cas">Cas concrets</a></li>
+        <li><a href="/hexalyn-pro/" data-nav="pro">Hexalyn Pro <span class="badge">Bêta</span></a></li>
+        <li><a href="/tarifs/" data-nav="tarifs">Tarifs</a></li>
+        <li><a href="/contact/" data-nav="contact">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a class="btn sm" href="/pro/">Accéder à Hexalyn Pro</a>
+        <a class="btn primary sm" href="/contact/">Demander un devis</a>
+      </div>
+    </nav>
+    <div class="theme-wrap">
+      <button class="theme-btn" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="Apparence : automatique">
+        <span data-theme-icon="auto"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" style="fill:currentColor"/></svg></span><span data-theme-icon="light"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg></span><span data-theme-icon="dark"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg></span>
+      </button>
+      <div class="theme-menu" id="theme-menu" role="menu" aria-label="Apparence" hidden>
+        <button type="button" role="menuitemradio" data-theme-set="auto" aria-checked="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" style="fill:currentColor"/></svg>Automatique<small>Suit votre appareil</small></button>
+        <button type="button" role="menuitemradio" data-theme-set="light" aria-checked="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg>Clair</button>
+        <button type="button" role="menuitemradio" data-theme-set="dark" aria-checked="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg>Sombre</button>
+      </div>
+    </div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="l1" d="M4 7h16"/><path class="l2" d="M4 12h16"/><path class="l3" d="M4 17h16"/></svg>
+      <span class="sr">Menu</span>
+    </button>
+  </div>
+</header>
+
+<main id="contenu">
+  <header class="page-head graphite">
+    <div class="wrap">
+      <p class="eyebrow"><b>●</b> Hexalyn Pro <span class="badge">Bêta fermée gratuite</span></p>
+      <h1>De la demande du client au paiement, sans paperasse le soir</h1>
+      <p class="lead">Hexalyn Pro est l'application que je développe pour les artisans du dépannage et du bâtiment : elle regroupe vos demandes, prépare vos devis, les fait signer en ligne, crée vos factures et relance à votre place.</p>
+      <div class="notice" role="note">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 2 21h20z"/><path d="M12 10v5M12 18v.5"/></svg>
+        <div><b>Application en cours d'évolution</b><p>Hexalyn Pro est en bêta fermée : elle est testée gratuitement par un petit groupe d'artisans invités. L'application est susceptible de connaître d'importantes modifications, fonctionnelles et visuelles, avant son lancement officiel.</p></div>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="#acces-beta">Demander un accès à la bêta</a>
+        <a class="btn" href="/pro/">Déjà testeur : se connecter</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section" aria-labelledby="t-vision">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow"><b>01</b> Pourquoi</p>
+        <h2 id="t-vision">Le premier qui répond décroche le chantier</h2>
+        <p>Sous une chaudière ou sur un toit, impossible de répondre au téléphone ou de taper un devis. Pendant ce temps, le client appelle le suivant. Hexalyn Pro s'occupe de cette partie : répondre vite, envoyer un devis propre, suivre jusqu'au paiement.</p>
+      </div>
+      <div class="grid g3">
+        <div class="card">
+          <span class="card-ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 13h5l1 3h6l1-3h5"/><path d="M3 4h18v16H3z"/></svg></span>
+          <h3>Toutes vos demandes au même endroit</h3>
+          <p>Les mails de vos clients sont repérés dans Gmail et triés, les demandes du formulaire en ligne arrivent directement. Réponse en un geste avec vos modèles.</p>
+        </div>
+        <div class="card">
+          <span class="card-ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 12h7M9 16h5"/></svg></span>
+          <h3>Des devis propres, signés en ligne</h3>
+          <p>Devis au format PDF à votre logo et vos couleurs, envoyé par mail. Votre client le consulte et le signe depuis son téléphone.</p>
+        </div>
+        <div class="card">
+          <span class="card-ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></span>
+          <h3>La facture en un geste</h3>
+          <p>Le devis signé devient une facture numérotée, avec vos mentions et votre IBAN. Vous marquez le paiement reçu, l'historique reste traçable.</p>
+        </div>
+        <div class="card">
+          <span class="card-ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 11a8 8 0 0 0-14.5-4.5L4 8M4 4v4h4M4 13a8 8 0 0 0 14.5 4.5L20 16M20 20v-4h-4"/></svg></span>
+          <h3>Des relances qui ne s'oublient pas</h3>
+          <p>Devis sans réponse et factures impayées : les relances sont préparées au bon moment, vous n'avez plus à y penser.</p>
+        </div>
+        <div class="card">
+          <span class="card-ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="17"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></span>
+          <h3>Agenda et fiches clients</h3>
+          <p>Vos rendez-vous dans Google Agenda, et pour chaque client l'historique de ses demandes, devis et factures.</p>
+        </div>
+        <div class="card">
+          <span class="card-ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20V4M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg></span>
+          <h3>Un tableau de bord clair</h3>
+          <p>Ce qui attend une réponse, les devis en cours, ce qui reste à encaisser : l'essentiel de votre activité en un coup d'œil.</p>
+        </div>
+      </div>
+      <p class="case-note">En préparation, non disponible dans la bêta actuelle : SMS automatique après un appel manqué, lignes de devis proposées à partir de la demande, paiement en ligne par carte.</p>
+    </div>
+  </section>
+
+  <section class="section alt" aria-labelledby="t-parcours">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow"><b>02</b> Le parcours</p>
+        <h2 id="t-parcours">Une demande, cinq étapes, zéro oubli</h2>
+      </div>
+      <ol class="steps steps-5">
+        <li><h3>Demande reçue</h3><p>Mail, formulaire ou saisie rapide : elle apparaît dans vos demandes.</p></li>
+        <li><h3>Réponse rapide</h3><p>Le client reçoit une réponse avec vos textes, en un geste.</p></li>
+        <li><h3>Devis signé</h3><p>Envoyé par mail, signé en ligne par le client.</p></li>
+        <li><h3>Facture envoyée</h3><p>Créée depuis le devis, envoyée avec vos coordonnées bancaires.</p></li>
+        <li><h3>Paiement suivi</h3><p>Relances si besoin, encaissement marqué, tout est tracé.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="acces-beta" aria-labelledby="t-acces">
+    <div class="wrap contact-grid">
+      <div class="form-card">
+        <h2 id="t-acces">Demander un accès à la bêta</h2>
+        <p class="muted">La bêta est gratuite et limitée à un petit nombre d'artisans, invités un par un. Je vous recontacte pour un court échange avant de vous ouvrir l'accès.</p>
+        <form class="form" data-lead="beta" novalidate>
+          <div class="row2">
+            <label class="field"><span>Nom et prénom</span><input name="nom" autocomplete="name" required><small class="err"></small></label>
+            <label class="field"><span>Entreprise</span><input name="entreprise" autocomplete="organization" required><small class="err"></small></label>
+          </div>
+          <label class="field"><span>Métier</span>
+            <select name="metier" required>
+              <option value="">Choisir</option>
+              <option>Plomberie, chauffage</option>
+              <option>Électricité</option>
+              <option>Serrurerie, vitrerie</option>
+              <option>Bâtiment, rénovation</option>
+              <option>Services à domicile</option>
+              <option>Autre</option>
+            </select><small class="err"></small></label>
+          <div class="row2">
+            <label class="field"><span>Email professionnel</span><input type="email" name="email" autocomplete="email" required><small class="err"></small></label>
+            <label class="field"><span>Téléphone</span><input type="tel" name="telephone" autocomplete="tel" inputmode="tel" required><small class="err"></small></label>
+          </div>
+          <fieldset class="field">
+            <legend>Ce que vous aimeriez automatiser <span class="opt">(facultatif)</span></legend>
+            <div class="chips">
+              <label class="chip"><input type="checkbox" name="besoins" value="Répondre aux demandes"><span>Répondre aux demandes</span></label>
+              <label class="chip"><input type="checkbox" name="besoins" value="Devis"><span>Devis</span></label>
+              <label class="chip"><input type="checkbox" name="besoins" value="Factures"><span>Factures</span></label>
+              <label class="chip"><input type="checkbox" name="besoins" value="Relances"><span>Relances</span></label>
+              <label class="chip"><input type="checkbox" name="besoins" value="Agenda"><span>Agenda</span></label>
+              <label class="chip"><input type="checkbox" name="besoins" value="Appels manqués"><span>Appels manqués</span></label>
+            </div>
+          </fieldset>
+          <label class="consent"><input type="checkbox" name="consentement" required><span>J'accepte que mes informations soient utilisées pour traiter ma demande d'accès. <a href="/mentions-legales/#donnees">En savoir plus</a></span></label>
+          <small class="err" data-err="consentement"></small>
+          <button class="btn primary block" type="submit">Envoyer ma demande d'accès</button>
+          <div class="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+      <aside class="coords" aria-label="Accès à l'application">
+        <div class="card">
+          <span class="card-ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="11" width="14" height="10"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+          <h3>Déjà invité ?</h3>
+          <p>Connectez-vous avec l'adresse mail de votre invitation : vous recevez un lien de connexion, sans mot de passe.</p>
+          <a class="btn block" href="/pro/">Ouvrir Hexalyn Pro</a>
+        </div>
+        <div class="card">
+          <span class="card-ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 2.8 5.9 6.2.8-4.6 4.3 1.2 6.2L12 17.2 6.4 20.2l1.2-6.2L3 9.7l6.2-.8z"/></svg></span>
+          <h3>Ce que j'attends des testeurs</h3>
+          <p>Utiliser l'application sur de vrais chantiers et me dire franchement ce qui marche et ce qui manque. Vos retours décident de la suite.</p>
+          <a class="link" href="/legal.html">Conditions de la bêta →</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="/" aria-label="Hexalyn, accueil"><svg viewBox="0 -2 264.5 62" style="height:22px;width:auto" role="img" aria-label="Hexalyn"><path d="M32 13 50.5 23.5v21L32 55 13.5 44.5v-21Z" stroke="currentColor" stroke-width="4.5" fill="none"/><path d="M13.5 34h37" stroke="currentColor" stroke-width="4.5"/><path d="M32 13V5" stroke="currentColor" stroke-width="3"/><circle cx="32" cy="4.5" r="3.4" fill="var(--ground)" stroke="var(--logo-orange)" stroke-width="2.6"/><rect x="26.5" y="28.5" width="11" height="11" fill="var(--logo-orange)"/><g transform="translate(80 3)"><g fill="none" stroke="currentColor" stroke-width="6.5" stroke-linejoin="miter"><path transform="translate(3.25 0)" d="M0 4V40M0 22L6 16H14L20 22V40"/><path transform="translate(30.25 0)" d="M20 40H6L0 34V22L6 16H14L20 22V28H0"/><path transform="translate(57.25 0)" d="M0 16L20 40M20 16L0 40"/><path transform="translate(84.25 0)" d="M2 16H14L20 22V40M20 28H6L0 34L6 40H20"/><path transform="translate(111.25 0)" d="M0 4V34L6 40H8"/><path transform="translate(126.25 0)" d="M0 16V28L6 34H20M20 16V44L14 50H2"/><path transform="translate(153.25 0)" d="M0 16V40M0 22L6 16H14L20 22V40"/></g></g></svg></a>
+        <p>Automatisation, sites web, conseil informatique et cybersécurité pour les artisans, TPE et PME.</p>
+        <p class="mono muted">● Réponse sous 24 h ouvrées</p>
+      </div>
+      <div>
+        <h2 class="foot-title">Services</h2>
+        <ul>
+          <li><a href="/services/#automatisation">Automatisation (n8n)</a></li>
+          <li><a href="/services/#sites-web">Création de sites web</a></li>
+          <li><a href="/services/#conseil-it">Conseil informatique</a></li>
+          <li><a href="/services/#cybersecurite">Cybersécurité</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="foot-title">Navigation</h2>
+        <ul>
+          <li><a href="/">Accueil</a></li>
+          <li><a href="/#cas-concrets">Cas concrets</a></li>
+          <li><a href="/tarifs/">Tarifs</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/hexalyn-pro/">Hexalyn Pro <span class="badge">Bêta</span></a></li>
+          <li><a href="/pro/">Espace testeurs Hexalyn Pro</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="foot-title">Contact</h2>
+        <ul class="foot-contact">
+          <li><a href="mailto:abdelkader.boutchiche.pro@gmail.com">abdelkader.boutchiche.pro@gmail.com</a></li>
+          <li><a href="tel:+33629277254">06 29 27 72 54</a></li>
+          <li>Hem (59), métropole lilloise</li>
+          <li class="mono muted">SIREN 133 187 278</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span data-year>2026</span> Hexalyn</span>
+      <a href="/mentions-legales/">Mentions légales</a>
+      <a href="/legal.html">Conditions de la bêta Hexalyn Pro</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

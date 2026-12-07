@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<script>
+  // Apparence choisie par le visiteur (Auto par défaut = réglage de l'appareil), appliquée avant l'affichage.
+  try { var t = localStorage.getItem('hexalyn-site-theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+</script>
+<meta name="theme-color" content="#F2F1EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0D10" media="(prefers-color-scheme: dark)">
+<meta property="og:site_name" content="Hexalyn">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<title>Tarifs · Sites web, automatisation n8n, conseil IT et cybersécurité · Hexalyn</title>
+<meta name="description" content="Tarifs Hexalyn : site vitrine à partir de 490 €, automatisation n8n à partir de 190 € le flux, audit informatique et cybersécurité à partir de 190 €. Hexalyn Pro gratuit pendant la bêta.">
+<meta property="og:title" content="Tarifs Hexalyn">
+<meta property="og:description" content="Des prix clairs pour les artisans, TPE et PME. Devis gratuit et sans engagement.">
+  <script type="module" crossorigin src="/assets/icons-C3g5-17W.js"></script>
+  <script type="module" crossorigin src="/assets/main-BQdXAM2P.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/main-DOiSQ-wp.css">
+</head>
+<body data-page="tarifs">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+  <div class="wrap hdr">
+    <a class="brand" href="/" aria-label="Hexalyn, accueil"><svg viewBox="0 -2 264.5 62" style="height:24px;width:auto" role="img" aria-label="Hexalyn"><path d="M32 13 50.5 23.5v21L32 55 13.5 44.5v-21Z" stroke="currentColor" stroke-width="4.5" fill="none"/><path d="M13.5 34h37" stroke="currentColor" stroke-width="4.5"/><path d="M32 13V5" stroke="currentColor" stroke-width="3"/><circle cx="32" cy="4.5" r="3.4" fill="var(--ground)" stroke="var(--logo-orange)" stroke-width="2.6"/><rect x="26.5" y="28.5" width="11" height="11" fill="var(--logo-orange)"/><g transform="translate(80 3)"><g fill="none" stroke="currentColor" stroke-width="6.5" stroke-linejoin="miter"><path transform="translate(3.25 0)" d="M0 4V40M0 22L6 16H14L20 22V40"/><path transform="translate(30.25 0)" d="M20 40H6L0 34V22L6 16H14L20 22V28H0"/><path transform="translate(57.25 0)" d="M0 16L20 40M20 16L0 40"/><path transform="translate(84.25 0)" d="M2 16H14L20 22V40M20 28H6L0 34L6 40H20"/><path transform="translate(111.25 0)" d="M0 4V34L6 40H8"/><path transform="translate(126.25 0)" d="M0 16V28L6 34H20M20 16V44L14 50H2"/><path transform="translate(153.25 0)" d="M0 16V40M0 22L6 16H14L20 22V40"/></g></g></svg></a>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <ul class="nav-links">
+        <li><a href="/" data-nav="home">Accueil</a></li>
+        <li><a href="/services/" data-nav="services">Services</a></li>
+        <li><a href="/#cas-concrets" data-nav="cas">Cas concrets</a></li>
+        <li><a href="/hexalyn-pro/" data-nav="pro">Hexalyn Pro <span class="badge">Bêta</span></a></li>
+        <li><a href="/tarifs/" data-nav="tarifs">Tarifs</a></li>
+        <li><a href="/contact/" data-nav="contact">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a class="btn sm" href="/pro/">Accéder à Hexalyn Pro</a>
+        <a class="btn primary sm" href="/contact/">Demander un devis</a>
+      </div>
+    </nav>
+    <div class="theme-wrap">
+      <button class="theme-btn" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu" aria-label="Apparence : automatique">
+        <span data-theme-icon="auto"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" style="fill:currentColor"/></svg></span><span data-theme-icon="light"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg></span><span data-theme-icon="dark"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg></span>
+      </button>
+      <div class="theme-menu" id="theme-menu" role="menu" aria-label="Apparence" hidden>
+        <button type="button" role="menuitemradio" data-theme-set="auto" aria-checked="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" style="fill:currentColor"/></svg>Automatique<small>Suit votre appareil</small></button>
+        <button type="button" role="menuitemradio" data-theme-set="light" aria-checked="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg>Clair</button>
+        <button type="button" role="menuitemradio" data-theme-set="dark" aria-checked="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg>Sombre</button>
+      </div>
+    </div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="l1" d="M4 7h16"/><path class="l2" d="M4 12h16"/><path class="l3" d="M4 17h16"/></svg>
+      <span class="sr">Menu</span>
+    </button>
+  </div>
+</header>
+
+<main id="contenu">
+  <header class="page-head circuit">
+    <div class="wrap">
+      <p class="eyebrow"><b>●</b> Tarifs</p>
+      <h1>Des prix clairs, un devis précis avant de commencer</h1>
+      <p class="lead">Les montants ci-dessous sont des points de départ. Après l'audit gratuit, vous recevez un devis détaillé : vous savez exactement ce que vous payez, et pourquoi.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="price-grid">
+        <article class="price" id="sites-web">
+          <span class="card-ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9M12 3c-2.5 2.7-3.8 5.7-3.8 9s1.3 6.3 3.8 9"/></svg></span>
+          <h2>Site web</h2>
+          <p class="for">Site vitrine professionnel clé en main.</p>
+          <p class="amount"><small>À partir de</small> 490 €</p>
+          <p class="unit">paiement unique</p>
+          <ul class="ticks">
+            <li>Jusqu'à 5 pages sur mesure, adaptées au mobile</li>
+            <li>Référencement local et fiche Google</li>
+            <li>Formulaire de contact ou de devis</li>
+            <li>Mentions légales et RGPD</li>
+            <li>Mise en ligne et formation</li>
+          </ul>
+          <a class="btn block" href="/contact/">Demander un devis</a>
+        </article>
+
+        <article class="price" id="automatisation">
+          <span class="card-ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="6" height="6"/><rect x="15" y="15" width="6" height="6"/><path d="M9 6h5l3 3v6M6 9v5l3 3h6"/></svg></span>
+          <h2>Automatisation n8n</h2>
+          <p class="for">Un flux ponctuel ou un pack sur mesure.</p>
+          <p class="amount"><small>À partir de</small> 190 €</p>
+          <p class="unit">par flux automatisé</p>
+          <ul class="ticks">
+            <li>Analyse de la tâche à automatiser</li>
+            <li>Connexion de vos outils existants</li>
+            <li>Tests sur vos vrais cas</li>
+            <li>Documentation simple</li>
+            <li>Pack de plusieurs flux : sur devis</li>
+          </ul>
+          <a class="btn block" href="/contact/">Demander un devis</a>
+        </article>
+
+        <article class="price" id="conseil">
+          <span class="card-ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <h2>Conseil IT et cybersécurité</h2>
+          <p class="for">Audit, plan d'action et accompagnement.</p>
+          <p class="amount"><small>À partir de</small> 190 €</p>
+          <p class="unit">pour un audit</p>
+          <ul class="ticks">
+            <li>Audit de l'installation et des accès</li>
+            <li>Rapport clair avec priorités chiffrées</li>
+            <li>Sauvegardes, MFA, messagerie sécurisée</li>
+            <li>Sensibilisation de l'équipe</li>
+            <li>Accompagnement : sur devis</li>
+          </ul>
+          <a class="btn block" href="/contact/">Demander un devis</a>
+        </article>
+
+        <article class="price featured" id="hexalyn-pro">
+          <span class="card-ic"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
+          <h2>Hexalyn Pro <span class="badge ok">Gratuit pendant la bêta</span></h2>
+          <p class="for">L'application administrative des artisans.</p>
+          <p class="amount">0 €</p>
+          <p class="unit">pendant la bêta fermée</p>
+          <ul class="ticks">
+            <li>Demandes, devis et signature en ligne</li>
+            <li>Factures, relances, encaissements suivis</li>
+            <li>Agenda et fiches clients</li>
+            <li>Accès sur invitation, places limitées</li>
+          </ul>
+          <a class="btn primary block" href="/hexalyn-pro/#acces-beta">Demander un accès</a>
+        </article>
+      </div>
+
+      <div class="price-extra">
+        <div><b>Maintenance de site</b>À partir de 19 € par mois : mises à jour, sauvegardes, petites modifications.</div>
+        <div><b>Sensibilisation cybersécurité</b>À partir de 149 € la session pour votre équipe, sur place ou à distance.</div>
+        <div><b>Audit gratuit</b>30 minutes pour faire le point, sans engagement, avant tout devis.</div>
+      </div>
+      <p class="price-note">Prix nets, TVA non applicable (article 293 B du CGI). Tarifs indicatifs : le prix final dépend du nombre de pages, d'outils à connecter ou de postes à sécuriser, et figure toujours sur un devis signé avant le démarrage.</p>
+    </div>
+  </section>
+
+  <section class="section alt" aria-labelledby="t-faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow"><b>●</b> Questions fréquentes</p>
+        <h2 id="t-faq">Ce qu'on me demande souvent</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Combien de temps faut-il pour un site ou une automatisation ?</summary>
+          <p>Comptez en général 2 à 4 semaines pour un site vitrine, selon la rapidité à rassembler textes et photos. Un flux d'automatisation simple est souvent prêt en quelques jours. Le délai exact figure sur le devis.</p>
+        </details>
+        <details>
+          <summary>Est-ce que je reste propriétaire de mon site et de mes automatisations ?</summary>
+          <p>Oui. Le nom de domaine, le contenu et les flux sont à vous. Si vous changez de prestataire, vous repartez avec tout.</p>
+        </details>
+        <details>
+          <summary>Et après la mise en place, je suis accompagné ?</summary>
+          <p>Oui. Je vous forme à l'utilisation, puis je reste disponible pour ajuster. Pour un suivi régulier (mises à jour, sauvegardes, évolutions), une formule de maintenance mensuelle est proposée.</p>
+        </details>
+        <details>
+          <summary>Y a-t-il des frais en plus ?</summary>
+          <p>Certains services ont leur propre abonnement (nom de domaine, hébergement, outil d'automatisation, SMS). Je les indique dans le devis et je privilégie les solutions gratuites ou peu chères quand elles suffisent.</p>
+        </details>
+        <details>
+          <summary>Comment fonctionne la bêta d'Hexalyn Pro ?</summary>
+          <p>La bêta est gratuite et fermée : quelques artisans sont invités un par un pour tester l'application sur leurs vrais chantiers et donner leur avis. L'application évolue encore et peut changer de façon importante avant son lancement. Vous serez prévenu à l'avance de la fin de la bêta et pourrez récupérer vos documents.</p>
+        </details>
+        <details>
+          <summary>Travaillez-vous à distance ?</summary>
+          <p>Hexalyn est basé à Hem, dans la métropole lilloise : je me déplace à Lille, Roubaix, Tourcoing, Villeneuve-d'Ascq et alentours. Partout ailleurs en France, tout se fait à distance (téléphone, visio, partage d'écran).</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="cta-band circuit">
+        <div>
+          <h2>Besoin d'un prix précis ?</h2>
+          <p>Décrivez votre projet, je vous envoie une estimation sous 24 h ouvrées.</p>
+        </div>
+        <div class="actions"><a class="btn primary" href="/contact/">Demander un devis gratuit</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="/" aria-label="Hexalyn, accueil"><svg viewBox="0 -2 264.5 62" style="height:22px;width:auto" role="img" aria-label="Hexalyn"><path d="M32 13 50.5 23.5v21L32 55 13.5 44.5v-21Z" stroke="currentColor" stroke-width="4.5" fill="none"/><path d="M13.5 34h37" stroke="currentColor" stroke-width="4.5"/><path d="M32 13V5" stroke="currentColor" stroke-width="3"/><circle cx="32" cy="4.5" r="3.4" fill="var(--ground)" stroke="var(--logo-orange)" stroke-width="2.6"/><rect x="26.5" y="28.5" width="11" height="11" fill="var(--logo-orange)"/><g transform="translate(80 3)"><g fill="none" stroke="currentColor" stroke-width="6.5" stroke-linejoin="miter"><path transform="translate(3.25 0)" d="M0 4V40M0 22L6 16H14L20 22V40"/><path transform="translate(30.25 0)" d="M20 40H6L0 34V22L6 16H14L20 22V28H0"/><path transform="translate(57.25 0)" d="M0 16L20 40M20 16L0 40"/><path transform="translate(84.25 0)" d="M2 16H14L20 22V40M20 28H6L0 34L6 40H20"/><path transform="translate(111.25 0)" d="M0 4V34L6 40H8"/><path transform="translate(126.25 0)" d="M0 16V28L6 34H20M20 16V44L14 50H2"/><path transform="translate(153.25 0)" d="M0 16V40M0 22L6 16H14L20 22V40"/></g></g></svg></a>
+        <p>Automatisation, sites web, conseil informatique et cybersécurité pour les artisans, TPE et PME.</p>
+        <p class="mono muted">● Réponse sous 24 h ouvrées</p>
+      </div>
+      <div>
+        <h2 class="foot-title">Services</h2>
+        <ul>
+          <li><a href="/services/#automatisation">Automatisation (n8n)</a></li>
+          <li><a href="/services/#sites-web">Création de sites web</a></li>
+          <li><a href="/services/#conseil-it">Conseil informatique</a></li>
+          <li><a href="/services/#cybersecurite">Cybersécurité</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="foot-title">Navigation</h2>
+        <ul>
+          <li><a href="/">Accueil</a></li>
+          <li><a href="/#cas-concrets">Cas concrets</a></li>
+          <li><a href="/tarifs/">Tarifs</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/hexalyn-pro/">Hexalyn Pro <span class="badge">Bêta</span></a></li>
+          <li><a href="/pro/">Espace testeurs Hexalyn Pro</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="foot-title">Contact</h2>
+        <ul class="foot-contact">
+          <li><a href="mailto:abdelkader.boutchiche.pro@gmail.com">abdelkader.boutchiche.pro@gmail.com</a></li>
+          <li><a href="tel:+33629277254">06 29 27 72 54</a></li>
+          <li>Hem (59), métropole lilloise</li>
+          <li class="mono muted">SIREN 133 187 278</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span data-year>2026</span> Hexalyn</span>
+      <a href="/mentions-legales/">Mentions légales</a>
+      <a href="/legal.html">Conditions de la bêta Hexalyn Pro</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
